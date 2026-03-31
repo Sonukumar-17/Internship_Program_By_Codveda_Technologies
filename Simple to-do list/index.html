@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Colorful To-Do List</title>
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌈 My To-Do List</h1>
+  </header>
+
+  <div class="main">
+    <div class="stats">
+      <span class="total">Total: 0</span>
+      <span class="done">Done: 0</span>
+      <span class="remaining">Remaining: 0</span>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="Enter new task">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- Link JS -->
+  <script src="script.js"></script>
+</body>
+</html>
